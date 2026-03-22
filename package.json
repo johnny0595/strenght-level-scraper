@@ -1,0 +1,29 @@
+{
+  "name": "strenght-level-scraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "collect": "node collect_exercises.js",
+    "scrape": "node scrape_standards.js",
+    "images": "node download_images.js",
+    "validate": "node validate.js",
+    "all": "node collect_exercises.js && node scrape_standards.js && node download_images.js && node validate.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnny0595/strenght-level-scraper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/johnny0595/strenght-level-scraper/issues"
+  },
+  "homepage": "https://github.com/johnny0595/strenght-level-scraper#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "playwright": "^1.58.2"
+  }
+}

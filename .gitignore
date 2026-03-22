@@ -1,0 +1,7 @@
+node_modules/
+exercise_database.sqlite
+images/
+scrape_errors.log
+scrape_progress.json
+exercises.json
+.playwright-mcp/

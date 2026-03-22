@@ -1,0 +1,20 @@
+[
+  {
+    "name": "bench press",
+    "slug": "bench-press",
+    "category": "barbell",
+    "totalLifts": null
+  },
+  {
+    "name": "squat",
+    "slug": "squat",
+    "category": "barbell",
+    "totalLifts": null
+  },
+  {
+    "name": "deadlift",
+    "slug": "deadlift",
+    "category": "barbell",
+    "totalLifts": null
+  }
+]
